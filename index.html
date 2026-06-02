@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Curreency Convertor</title>
+  </head>
+  <body>
+    <form class="form">
+      <div class="heading">
+        <h2>Currency Convertor</h2>
+      </div>
+
+      
+        <input type="text"   id="num" placeholder="Enter Amt.">
+      
+
+      <div class="dropdown">
+        <div class="from">
+          <div class="frm">
+            <h3>From</h3>
+          </div>
+            
+          <div class="option">
+            <div class="img">
+             <img src="https://flagsapi.com/US/shiny/64.png" alt="" class="img"/>
+            </div>
+            <select name="contry" class="cnty_list" id="from">
+              <option >USD</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="to">
+          <div class="frm">
+            <h3>To</h3>
+          </div>
+
+          <div class="option">
+            <div class="img">
+              <img src="https://flagsapi.com/IN/shiny/64.png" alt="" class="img"/>
+            </div>
+            <select name="contry" class="cnty_list ">
+                 <option >INR</option>
+            </select>
+          </div>
+        </div>
+
+        <button id="btn">Get Exchange Rate</button>
+
+        <div id="Message">
+          <p>Message</p>
+        </div>
+
+      </div>
+    
+     
+     
+    </form>
+
+    <script src="country.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
